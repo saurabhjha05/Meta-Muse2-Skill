@@ -1,0 +1,90 @@
+[
+  {
+    "id": "C01",
+    "skill": "commercial",
+    "brief": "A soft refill pouch passes in front of a rigid blue carton on a counter and reveals it again.",
+    "direction": "Locked medium shot. The carton rests back left, flat printed panels and square corners. A hand lifts the white pouch by its seam. Only the pouch sags. It crosses the carton, clears it and settles at right. Hold both outlines for the final second.",
+    "checks": [
+      "Carton corners and printed face survive occlusion",
+      "Only the pouch flexes under load"
+    ],
+    "inspect": "Full cover to first clear frame"
+  },
+  {
+    "id": "C02",
+    "skill": "commercial",
+    "brief": "A vendor hands one pouch from a six-product basket to a shopper. Five other packs stay inside.",
+    "direction": "High three-quarter view. Three small cartons at back, two jars at the sides, one soft pouch in front. Vendor lifts only the pouch. Shopper cups the base before the vendor releases the seam. Hands clear the rim. Hold all five remaining packs in view.",
+    "checks": [
+      "Exactly five original items remain",
+      "Receiver supports pouch before release"
+    ],
+    "inspect": "Lift through release and final count"
+  },
+  {
+    "id": "C03",
+    "skill": "commercial",
+    "brief": "A model changes from a green jacket to a cream coat behind a passing sleeve, then turns to camera.",
+    "direction": "Tripod, full body. Model holds rear pose on a floor mark. A sleeve covers the lens. Hard cut under full cover, changing only the outer layer. Sleeve clears on matching heels and hair. Shoulders lead the turn through profile. Settle before smiling.",
+    "checks": [
+      "Only the outer layer changes at cover",
+      "Face and hair remain stable during turn"
+    ],
+    "inspect": "Last visible pose to first frontal view"
+  },
+  {
+    "id": "C04",
+    "skill": "commercial",
+    "brief": "A creator opens a red hinged tin marked TEA and closes it for a readable final product shot.",
+    "direction": "Fixed phone, window light. Tin centred on a plain board. Thumb lifts the front edge. Lid pivots around the rear hinge. Close until flush. Hand exits sideways. Hold lid square to camera for the last second with TEA fully visible.",
+    "checks": [
+      "Hinge stays attached and lid shape stays rigid",
+      "TEA readable and unobstructed for final second"
+    ],
+    "inspect": "Lid travel and final hold"
+  },
+  {
+    "id": "F01",
+    "skill": "cinematic",
+    "brief": "An adult in thin glasses turns from profile toward camera and smiles as a train passes behind.",
+    "direction": "Stable chest-up, subject near optical centre. Eyes lead a smooth turn. Far cheek and eye emerge gradually, bridge stays seated. Shoulders settle before a small smile. Passing train blurs behind the face.",
+    "checks": [
+      "No single-frame facial or teeth distortion",
+      "Glasses stay seated throughout rotation"
+    ],
+    "inspect": "Profile through smile, including adjacent frames"
+  },
+  {
+    "id": "F02",
+    "skill": "cinematic",
+    "brief": "In one take a courier walks left to right through a kitchen doorway into a hall carrying a yellow envelope.",
+    "direction": "Side track at walking speed through two open-front sets. Keep feet visible. Courier pushes door with left hand, yellow envelope stays in right. Traverse threshold at mid-shot and stop beside a bench, envelope still visible.",
+    "checks": [
+      "Unbroken crossing with plausible foot contact",
+      "Same hand and envelope through doorway"
+    ],
+    "inspect": "Three steps across threshold"
+  },
+  {
+    "id": "F03",
+    "skill": "cinematic",
+    "brief": "A milkman nods to music in a moving right-hand-drive truck. Reveal halfway that a cow is driving.",
+    "direction": "Exterior frontal camera starts tight on passenger at viewer right. Keep glass free of revealing reflections. Slide toward viewer left at midpoint to uncover one wheel under bovine hooves. Cow stays at viewer left. Both nod once as road recedes.",
+    "checks": [
+      "Driver hidden including reflections until halfway",
+      "Single wheel remains on cow side after reveal"
+    ],
+    "inspect": "Glass before reveal and first shared frame"
+  },
+  {
+    "id": "F04",
+    "skill": "cinematic",
+    "brief": "Camera arcs around a frozen dancer and airborne scarf. Motion resumes in the last two seconds.",
+    "direction": "Wide full figure. One planted heel, blue scarf suspended over a brass rail. Camera moves from side toward front. Scarf and pose fixed relative to rail while overlaps change. Camera stops with two seconds left. Scarf drops and dancer completes the step.",
+    "checks": [
+      "Parallax changes while pose and scarf stay fixed",
+      "Release occurs only in final two seconds"
+    ],
+    "inspect": "Arc and frames immediately around release"
+  }
+]

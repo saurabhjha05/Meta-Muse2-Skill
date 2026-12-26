@@ -60,6 +60,43 @@ A possible output excerpt
 
 > Keep the existing shot order and runtime. At 4 seconds the actor’s glasses drift during a turn. At 6 seconds the carton bends when a pouch crosses it. Rewrite only those beats. Give me one change to test first.
 
+## Run the benchmark
+
+The [benchmark guide](benchmark/README.md) covers eight cases, scoring and optional frame extraction. Python 3.10+ is the only dependency for the runner. Replace `python` with `py` on Windows or `python3` if needed.
+
+### Check the suite offline
+
+Download and extract the repository ZIP or clone it. From the repository root run
+
+```sh
+cd benchmark
+python -B bench.py check
+python -B -m unittest -v
+```
+
+These commands check both skill files, the case definitions and the scoring software. They generate no video and measure no model quality.
+
+### Compare four real renders
+
+From the same directory run
+
+```sh
+python bench.py init pilot --live --cases F01 C01 --repeat 1
+```
+
+1. Open `pilot/private/key.json`. Each case has a plain brief and a skill-assisted version. For each directed file, follow its first line in a fresh chat using the named skill. Replace the file with the resulting video prompt. Leave the baseline unchanged.
+2. Render the four numbered prompts in order in Muse. Use matching settings and references within each pair. Save each original video under its matching ID, for example `pilot/media/V001.mp4`. Fill in `pilot/settings.json`. The runner never submits jobs or spends credits.
+3. Have a reviewer score the numbered videos in `pilot/review.csv` without seeing the key. Follow the [scorecard](benchmark/README.md#scorecard). Keep failures, including single-frame defects.
+4. Run `python bench.py report pilot` and open `pilot/report.md`. Pending pairs are excluded. A tie can mean both clips failed, so compare pass counts too.
+
+For all 48 renders use `python bench.py init full --live` and later `python bench.py report full`. Omit `--live` for the fixed examples, which test specific wording rather than the installed skills. Use a new folder for each run.
+
+### Contribute results
+
+[Open a benchmark report](https://github.com/saurabhjha05/Meta-Muse2-Skill/issues/new?template=benchmark.md) and paste the aggregate report after checking it for private information. Include the tested commit, mode, assistant and renderer versions, settings, repeat count and a concrete observation. Partial runs and negative results are welcome. Label them clearly.
+
+Keep raw footage, reference images, prompts, reviewer details and the assignment key private. To improve a test, submit a pull request with the changed case, rationale and offline test output. Keep changed cases separate from historical comparisons.
+
 ## What informed the skills
 
 We studied community-created Meta Muse 2 prompts for commercial and cinematic videos, including examples creators reported had worked particularly well. We looked at how writers assign references, stage reveals, time camera moves and carry object state between shots. The [design notes](docs/prompt-analysis.md) discuss 11 examples and include tests you can run on your own footage.
